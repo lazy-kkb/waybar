@@ -26,26 +26,26 @@
         //"custom/spotify"
     ],
     "modules-center": [
-        "cpu",
-        "memory",
-        "custom/storage"
+        //"cpu",
+        //"memory",
+        //"custom/storage"
         //"hyprland/window",
-        //"clock#date",
+        "clock#date"
         //"custom/weather",
         //"custom/gammastep"
     ],
     "modules-right": [
         //"backlight",
-        //"cpu",
-        //"memory",
-        //"custom/storage", 
+        "cpu",
+        "memory",
+        "custom/storage", 
         //"battery",
         //"pulseaudio",
         "wireplumber",
         //"custom/screenshot_t",
         "tray",
-        "custom/weather",
-        "clock#date",
+        //"custom/weather",
+        //"clock#date",
         "custom/power"
     ],
 
