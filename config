@@ -13,39 +13,26 @@
     "margin-bottom": 0,
     "margin-right": 0,
 
-    "spacing": 5, // Gaps between modules (4px)
+    "spacing": 7, // Gaps between modules (4px)
 
     "modules-left": [
-        //"custom/rofi",
         "hyprland/workspaces",
         "hyprland/window"
-        //"hyprland/submap",
-        //"temperature",
-        //"idle_inhibitor",
-        //"mpd"
-        //"custom/spotify"
     ],
     "modules-center": [
-        //"cpu",
-        //"memory",
-        //"custom/storage"
-        //"hyprland/window",
         "clock#date"
-        //"custom/weather",
-        //"custom/gammastep"
     ],
     "modules-right": [
         //"backlight",
         "cpu",
         "memory",
+        "custom/gpu-usage",
         "custom/storage", 
         //"battery",
         //"pulseaudio",
         "wireplumber",
-        //"custom/screenshot_t",
+        "custom/screenshot_t",
         "tray",
-        //"custom/weather",
-        //"clock#date",
         "custom/power"
     ],
 
@@ -62,7 +49,6 @@
         "format": " |",
         "tooltip": false
     },
-
 
     "custom/rofi": {
         "format": "",
@@ -112,6 +98,14 @@
         "format": "  {used:0.2f} / {total:0.0f} GB",
         "on-click": "ghostty -e btop"
     },
+    
+    "custom/gpu-usage": {
+            "format": " {} {icon}",
+            "exec": "gpu-usage-waybar",
+            "return-type": "json",
+            "format-icons": " ",
+            "on-click": "ghostty -e nvtop",
+        },
 
     "battery": {
         "interval": 2,
@@ -192,14 +186,14 @@
         "min-length": 3
     },
 
-"custom/spotify": {
-    "exec": "~/.config/waybar/mediaplayer.py --player spotify",
-    "format": "{}  ",
-    "return-type": "json",
-    "on-click": "playerctl play-pause",
-    "on-scroll-up": "playerctl next",
-    "on-scroll-down": "playerctl previous"
-},
+    "custom/spotify": {
+        "exec": "~/.config/waybar/mediaplayer.py --player spotify",
+        "format": "{}  ",
+        "return-type": "json",
+        "on-click": "playerctl play-pause",
+        "on-scroll-up": "playerctl next",
+        "on-scroll-down": "playerctl previous"
+    },
 
     "custom/media": {
         "format": "{0} {1}",
